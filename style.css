@@ -1,10 +1,28 @@
+
 h1 {
     background-color: aqua;
-    font-size: 30px;
     color: blue;
+    text-align: center;
+    width: 300px;
+    height: 55px;
+    border: 2px blue solid;
+    margin: 0 auto;
+    line-height: 50px;
+    border-radius: 20px;
 }
-
-p {
-    background-color: yellowgreen;
+ul {
+    text-align: center;
+    width:200px;
+    margin:0 auto;
+    margin-top: 30px;
+    background-color: aqua;
+    border: solid 2px blue;
+    border-radius: 20px;
 }
-
+li {
+    margin: 10px;
+    text-align:left;
+}
+span{
+    color:blue
+}
